@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.12
+- Talent data for game build 1.60.1.71309, the same as wow-4e.com:
+  - Druid Balance: new: Starlight Wrath, Moon and Stars, Dreamstate; gone: Improved Wrath, Improved Moonfire,
+    Moonfury; changed: Improved Starfire.
+- Builds for Druid made before this update import with a warning that their talents have moved: open them in the
+  Build Calculator on wow-4e.com, fix them and import them again.
+
 ## 1.0.11
 - Talent data for game build 1.60.1.71139, the same as wow-4e.com. No talents changed, so your saved builds read the
   same; without this update the export box warns that the data is from an older game build.
