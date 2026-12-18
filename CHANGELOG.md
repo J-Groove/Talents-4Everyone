@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.14
+- Talent data for game build 1.60.1.71542, the same as wow-4e.com:
+  - Warrior Protection: changed: Iron Will.
+- Builds for Warrior made before this update import with a warning that their talents have moved: open them in the
+  Build Calculator on wow-4e.com, fix them and import them again.
+
 ## 1.0.13
 - Talent data for game build 1.60.1.71346, the same as wow-4e.com. No talents changed, so your saved builds read the
   same; without this update the export box warns that the data is from an older game build.
