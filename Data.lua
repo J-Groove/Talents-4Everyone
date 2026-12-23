@@ -5,9 +5,9 @@
 local _, ns = ...
 
 ns.Data = {
-  build = "1.60.1.71542",
+  build = "1.60.1.71619",
   classes = {
-    [1] = { name = "Warrior", icon = "classicon_warrior", -- talents from 1.60.1.71542
+    [1] = { name = "Warrior", icon = "classicon_warrior", -- talents from 1.60.1.71619
       { id = 161, name = "Arms", icon = "ability_rogue_eviscerate", nodes = { 105958, 105957, 105956, 105955, 105954, 105952, 105951, 105950, 105949, 105948, 105947, 110524, 105945, 105944, 110858, 105942, 105941 },
         talents = {
           { name = "Improved Heroic Strike", icon = "ability_rogue_ambush", ranks = 3, spell = 12282, row = 1, col = 1, passive = true, desc = { "Reduces the cost of your Heroic Strike ability by 1 Rage.", "Reduces the cost of your Heroic Strike ability by 2 Rage.", "Reduces the cost of your Heroic Strike ability by 3 Rage." } },
@@ -69,12 +69,12 @@ ns.Data = {
           { name = "Improved Shield Wall", icon = "ability_warrior_shieldwall", ranks = 2, spell = 12312, row = 5, col = 1, passive = true, desc = { "Reduces the cooldown of your Shield Wall ability by 5.5 min.", "Reduces the cooldown of your Shield Wall ability by 11.0 min." } },
           { name = "Concussion Blow", icon = "ability_thunderbolt", ranks = 1, spell = 12809, row = 5, col = 2, cast = "10 Rage · Melee range · Instant · 45 sec cooldown", desc = { "Stuns the target for 5 sec." } },
           { name = "Focused Rage", icon = "ability_warrior_focusedrage", ranks = 3, spell = 29787, row = 5, col = 3, passive = true, desc = { "Reduces the Rage cost of your offensive abilities by 1.", "Reduces the Rage cost of your offensive abilities by 2.", "Reduces the Rage cost of your offensive abilities by 3." } },
-          { name = "Bastion", icon = "inv_shield_04", ranks = 5, spell = 16538, row = 6, col = 3, passive = true, desc = { "Increases all damage you deal by 2% while a shield is equipped.", "Increases all damage you deal by 4% while a shield is equipped.", "Increases all damage you deal by 6% while a shield is equipped.", "Increases all damage you deal by 8% while a shield is equipped.", "Increases all damage you deal by 10% while a shield is equipped." } },
+          { name = "Bastion", icon = "inv_shield_04", ranks = 5, spell = 16538, row = 6, col = 3, passive = true, desc = { "Increases all Physical damage you deal by 2% while a shield is equipped.", "Increases all Physical damage you deal by 4% while a shield is equipped.", "Increases all Physical damage you deal by 6% while a shield is equipped.", "Increases all Physical damage you deal by 8% while a shield is equipped.", "Increases all Physical damage you deal by 10% while a shield is equipped." } },
           { name = "Shield Slam", icon = "inv_shield_05", ranks = 1, spell = 23922, row = 7, col = 2, req = { index = 15, rank = 1 }, cast = "20 Rage · Melee range · Instant · 6 sec cooldown", desc = { "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat." } },
         },
       },
     },
-    [2] = { name = "Paladin", icon = "classicon_paladin", -- talents from 1.60.1.71542
+    [2] = { name = "Paladin", icon = "classicon_paladin", -- talents from 1.60.1.71619
       { id = 382, name = "Holy", icon = "spell_holy_holybolt", nodes = { 105335, 113630, 105333, 110871, 105334, 105327, 105325, 105329, 105704, 105324, 110873, 105330, 110872, 105323, 113631, 105321, 105320 },
         talents = {
           { name = "Spiritual Focus", icon = "spell_arcane_blink", ranks = 5, spell = 20205, row = 1, col = 2, passive = true, desc = { "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 14% chance to not lose casting time when you take damage.", "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 28% chance to not lose casting time when you take damage.", "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 42% chance to not lose casting time when you take damage.", "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 56% chance to not lose casting time when you take damage.", "Gives your Flash of Light, Holy Light, and Light's Vigil spells a 70% chance to not lose casting time when you take damage." } },
@@ -139,7 +139,7 @@ ns.Data = {
         },
       },
     },
-    [3] = { name = "Hunter", icon = "classicon_hunter", -- talents from 1.60.1.71542
+    [3] = { name = "Hunter", icon = "classicon_hunter", -- talents from 1.60.1.71619
       { id = 361, name = "Beast Mastery", icon = "ability_hunter_beasttaming", nodes = { 104960, 104976, 104975, 104974, 104972, 104973, 104970, 104969, 104968, 104967, 104966, 104965, 104964, 104963, 104962, 104961 },
         talents = {
           { name = "Deadly Aspects", icon = "spell_nature_ravenform", ranks = 5, spell = 19552, row = 1, col = 2, passive = true, desc = { "While Aspect of the Hawk is active, Auto Shot has a 2% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 2% chance of increasing melee attack speed by 30% for 12 sec.", "While Aspect of the Hawk is active, Auto Shot has a 4% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 4% chance of increasing melee attack speed by 30% for 12 sec.", "While Aspect of the Hawk is active, Auto Shot has a 6% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 6% chance of increasing melee attack speed by 30% for 12 sec.", "While Aspect of the Hawk is active, Auto Shot has a 8% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 8% chance of increasing melee attack speed by 30% for 12 sec.", "While Aspect of the Hawk is active, Auto Shot has a 10% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 10% chance of increasing melee attack speed by 30% for 12 sec." } },
@@ -203,7 +203,7 @@ ns.Data = {
         },
       },
     },
-    [4] = { name = "Rogue", icon = "classicon_rogue", -- talents from 1.60.1.71542
+    [4] = { name = "Rogue", icon = "classicon_rogue", -- talents from 1.60.1.71619
       { id = 182, name = "Assassination", icon = "ability_rogue_eviscerate", nodes = { 105742, 105723, 105722, 105721, 105717, 105739, 105720, 105718, 105716, 105714, 105715, 105713, 113633, 105712, 105711, 105710, 105709 },
         talents = {
           { name = "Improved Gouge", icon = "ability_gouge", ranks = 3, spell = 13741, row = 1, col = 1, passive = true, desc = { "Increases the duration of your Gouge ability by 0.5 sec.", "Increases the duration of your Gouge ability by 1 sec.", "Increases the duration of your Gouge ability by 1.5 sec." } },
@@ -271,7 +271,7 @@ ns.Data = {
         },
       },
     },
-    [5] = { name = "Priest", icon = "classicon_priest", -- talents from 1.60.1.71542
+    [5] = { name = "Priest", icon = "classicon_priest", -- talents from 1.60.1.71619
       { id = 201, name = "Discipline", icon = "spell_holy_wordfortitude", nodes = { 110853, 105850, 105849, 105848, 110852, 105837, 105845, 105842, 105844, 105846, 105843, 105841, 105838, 105839, 105834, 105835, 105840, 105836 },
         talents = {
           { name = "Power in Light", icon = "spell_holy_searinglight", ranks = 5, spell = 1309969, row = 1, col = 1, passive = true, desc = { "Your Smite and Penance spells deal 2% increased damage to targets afflicted with your Holy Fire or Shadow Word: Pain.", "Your Smite and Penance spells deal 4% increased damage to targets afflicted with your Holy Fire or Shadow Word: Pain.", "Your Smite and Penance spells deal 6% increased damage to targets afflicted with your Holy Fire or Shadow Word: Pain.", "Your Smite and Penance spells deal 8% increased damage to targets afflicted with your Holy Fire or Shadow Word: Pain.", "Your Smite and Penance spells deal 10% increased damage to targets afflicted with your Holy Fire or Shadow Word: Pain." } },
@@ -337,7 +337,7 @@ ns.Data = {
         },
       },
     },
-    [7] = { name = "Shaman", icon = "classicon_shaman", -- talents from 1.60.1.71542
+    [7] = { name = "Shaman", icon = "classicon_shaman", -- talents from 1.60.1.71619
       { id = 261, name = "Elemental", icon = "spell_nature_lightning", nodes = { 104773, 104772, 104769, 104767, 104771, 104770, 104768, 104765, 104764, 104763, 104762, 104761, 104760, 104759, 104766, 104758 },
         talents = {
           { name = "Convection", icon = "spell_nature_wispsplode", ranks = 5, spell = 16039, row = 1, col = 2, passive = true, desc = { "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 2%.", "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 4%.", "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 6%.", "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 8%.", "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 10%." } },
@@ -401,7 +401,7 @@ ns.Data = {
         },
       },
     },
-    [8] = { name = "Mage", icon = "classicon_mage", -- talents from 1.60.1.71542
+    [8] = { name = "Mage", icon = "classicon_mage", -- talents from 1.60.1.71619
       { id = 81, name = "Arcane", icon = "spell_holy_magicalsentry", nodes = { 105815, 105813, 105802, 105812, 105811, 105810, 105809, 105808, 105807, 105806, 105805, 105804, 105803, 113627, 105801, 105800, 105799, 105798 },
         talents = {
           { name = "Wand Specialization", icon = "inv_wand_01", ranks = 2, spell = 6057, row = 1, col = 1, passive = true, desc = { "Increases your damage with Wands by 13%.", "Increases your damage with Wands by 25%." } },
@@ -413,11 +413,11 @@ ns.Data = {
           { name = "Missile Barrage", icon = "ability_mage_missilebarrage", ranks = 2, spell = 400588, row = 2, col = 4, passive = true, desc = { "Gives your Arcane Blast spell a 20% chance, and your Arcane Wrath, Fireball, Frostbolt, and Frostfire Bolt spells a 10% chance to reduce the channeled duration of your next Arcane Missiles spell by 50%, reduce the Mana cost by 100%, and missiles fire every 0.5 sec.", "Gives your Arcane Blast spell a 40% chance, and your Arcane Wrath, Fireball, Frostbolt, and Frostfire Bolt spells a 20% chance to reduce the channeled duration of your next Arcane Missiles spell by 50%, reduce the Mana cost by 100%, and missiles fire every 0.5 sec." } },
           { name = "Arcane Geometry", icon = "inv_ability_mage_radiantspark", ranks = 2, spell = 11247, row = 3, col = 1, passive = true, desc = { "Increases the range of your Arcane spells by 3 yards.", "Increases the range of your Arcane spells by 6 yards." } },
           { name = "Arcane Impact", icon = "spell_nature_wispsplode", ranks = 3, spell = 11242, row = 3, col = 2, passive = true, desc = { "Increases the critical strike chance of your Arcane spells by 2%.", "Increases the critical strike chance of your Arcane spells by 4%.", "Increases the critical strike chance of your Arcane spells by 6%." } },
-          { name = "Arcane Blast", icon = "spell_arcane_blast", ranks = 1, spell = 400574, row = 3, col = 4, cast = "15% of base mana · 30 yd range · 1.5 sec cast", desc = { "Blasts the target with energy, dealing 34 to 38 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application." } },
+          { name = "Arcane Blast", icon = "spell_arcane_blast", ranks = 1, spell = 400574, row = 3, col = 4, cast = "15% of base mana · 30 yd range · 1.5 sec cast", desc = { "Blasts the target with energy, dealing 37 to 43 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application." } },
           { name = "Arcane Shielding", icon = "spell_shadow_detectlesserinvisibility", ranks = 2, spell = 11252, row = 4, col = 1, passive = true, desc = { "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 17% and increases the resistances granted by your Mage Armor spell by 25%.", "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 33% and increases the resistances granted by your Mage Armor spell by 50%." } },
           { name = "Improved Counterspell", icon = "spell_frost_iceshock", ranks = 2, spell = 11255, row = 4, col = 2, passive = true, desc = { "Your Counterspell also Silences the target for 2 sec.", "Your Counterspell also Silences the target for 4 sec." } },
           { name = "Arcane Meditation", icon = "spell_shadow_siphonmana", ranks = 3, spell = 18462, row = 4, col = 3, req = { index = 6, rank = 5 }, passive = true, desc = { "Allows 17% of your Mana regeneration to continue while casting.", "Allows 33% of your Mana regeneration to continue while casting.", "Allows 50% of your Mana regeneration to continue while casting." } },
-          { name = "Arcane Wrath", icon = "ability_mage_netherwindpresence", ranks = 1, spell = 1326079, row = 4, col = 4, req = { index = 10, rank = 1 }, cast = "140 Mana · 30 yd range · 3.5 sec cast · 6 sec cooldown", desc = { "Launches a projectile of pure Arcane energy at the enemy target, causing 121 to 145 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana." } },
+          { name = "Arcane Wrath", icon = "ability_mage_netherwindpresence", ranks = 1, spell = 1326079, row = 4, col = 4, req = { index = 10, rank = 1 }, cast = "140 Mana · 30 yd range · 3.5 sec cast · 6 sec cooldown", desc = { "Launches a projectile of pure Arcane energy at the enemy target, causing 146 to 174 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana." } },
           { name = "Presence of Mind", icon = "spell_nature_enchantarmor", ranks = 1, spell = 12043, row = 5, col = 2, cast = "Instant · 3 min cooldown", desc = { "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell." } },
           { name = "Arcane Mind", icon = "spell_shadow_charm", ranks = 5, spell = 11232, row = 5, col = 3, passive = true, desc = { "Increases your Intellect by 2% and increases the critical strike damage bonus of your Arcane spells by 20%.", "Increases your Intellect by 4% and increases the critical strike damage bonus of your Arcane spells by 40%.", "Increases your Intellect by 6% and increases the critical strike damage bonus of your Arcane spells by 60%.", "Increases your Intellect by 8% and increases the critical strike damage bonus of your Arcane spells by 80%.", "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%." } },
           { name = "Arcane Instability", icon = "spell_shadow_teleport", ranks = 3, spell = 15058, row = 6, col = 3, passive = true, desc = { "Increases the damage done by your spells by 1% and your critical strike chance by 1%.", "Increases the damage done by your spells by 2% and your critical strike chance by 2%.", "Increases the damage done by your spells by 3% and your critical strike chance by 3%." } },
@@ -433,7 +433,7 @@ ns.Data = {
           { name = "Impact", icon = "spell_fire_meteorstorm", ranks = 3, spell = 11103, row = 2, col = 3, passive = true, desc = { "Gives your Fire spells a 3% chance to stun the target for 2 sec.", "Gives your Fire spells a 7% chance to stun the target for 2 sec.", "Gives your Fire spells a 10% chance to stun the target for 2 sec." } },
           { name = "Burning Soul", icon = "spell_fire_fire", ranks = 3, spell = 11083, row = 3, col = 1, passive = true, desc = { "Gives your Fire spells a 23% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 10%.", "Gives your Fire spells a 47% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 20%.", "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%." } },
           { name = "Improved Flamestrike", icon = "spell_fire_selfdestruct", ranks = 3, spell = 11108, row = 3, col = 2, passive = true, desc = { "Increases the critical strike chance of your Flamestrike spell by 5%.", "Increases the critical strike chance of your Flamestrike spell by 10%.", "Increases the critical strike chance of your Flamestrike spell by 15%." } },
-          { name = "Pyroblast", icon = "spell_fire_fireball02", ranks = 1, spell = 11366, row = 3, col = 3, cast = "125 Mana · 35 yd range · 6 sec cast", desc = { "Hurls an immense fiery boulder that causes 101 to 131 Fire damage and an additional 44 Fire damage over 12 sec." } },
+          { name = "Pyroblast", icon = "spell_fire_fireball02", ranks = 1, spell = 11366, row = 3, col = 3, cast = "125 Mana · 35 yd range · 6 sec cast", desc = { "Hurls an immense fiery boulder that causes 111 to 145 Fire damage and an additional 44 Fire damage over 12 sec." } },
           { name = "Improved Fire Blast", icon = "spell_fire_lavaspawn", ranks = 2, spell = 11078, row = 3, col = 4, passive = true, desc = { "Reduces the cooldown of your Fire Blast spell by 1 sec and increases its range by 8 yards.", "Reduces the cooldown of your Fire Blast spell by 2 sec and increases its range by 15 yards." } },
           { name = "Improved Scorch", icon = "spell_fire_soulburn", ranks = 3, spell = 11095, row = 4, col = 1, passive = true, desc = { "Your Scorch spell has a 33% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.", "Your Scorch spell has a 67% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.", "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times." } },
           { name = "Improved Fire Ward", icon = "spell_fire_firearmor", ranks = 2, spell = 11094, row = 4, col = 2, passive = true, desc = { "Causes your Fire Ward to have a 10% chance to reflect Fire spells while active.", "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active." } },
@@ -468,7 +468,7 @@ ns.Data = {
         },
       },
     },
-    [9] = { name = "Warlock", icon = "classicon_warlock", -- talents from 1.60.1.71542
+    [9] = { name = "Warlock", icon = "classicon_warlock", -- talents from 1.60.1.71619
       { id = 302, name = "Affliction", icon = "spell_shadow_deathcoil", nodes = { 105921, 105925, 105924, 105923, 105922, 105920, 105919, 105918, 105916, 105917, 110876, 105914, 105913, 105912, 105911, 105910, 105909 },
         talents = {
           { name = "Improved Life Tap", icon = "spell_shadow_burningspirit", ranks = 2, spell = 18182, row = 1, col = 1, passive = true, desc = { "Increases the amount of Mana awarded by your Life Tap spell by 10%.", "Increases the amount of Mana awarded by your Life Tap spell by 20%." } },
@@ -534,7 +534,7 @@ ns.Data = {
         },
       },
     },
-    [11] = { name = "Druid", icon = "classicon_druid", -- talents from 1.60.1.71542
+    [11] = { name = "Druid", icon = "classicon_druid", -- talents from 1.60.1.71619
       { id = 283, name = "Balance", icon = "spell_nature_starfall", nodes = { 104923, 104924, 104925, 104931, 104927, 104929, 104926, 104928, 104930, 104932, 104933, 110844, 104934, 104935, 104936, 104937 },
         talents = {
           { name = "Starlight Wrath", icon = "spell_nature_abolishmagic", ranks = 5, spell = 16814, row = 1, col = 2, passive = true, desc = { "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.", "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.", "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%.", "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%.", "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%." } },
@@ -613,7 +613,7 @@ ns.Data = {
     [8] = "Troll",
     [96] = "Windshaper Skyborne",
   },
-  legacy = { -- from 1.60.1.71542
+  legacy = { -- from 1.60.1.71619
     { id = 1188, nodes = { 110305, 110301, 110298, 113511, 113510, 110296, 110304, 110300, 110303 }, early = { [3] = 1 } }, -- Adventure
     { id = 1189, nodes = { 110319, 110313, 110316, 113513, 113512, 110315, 110309, 110318, 110314 }, early = {  } }, -- Resourcefulness
     { id = 1187, nodes = { 110289, 110290, 110286, 110284, 110291, 110292, 113508, 113506, 110293 }, early = {  } }, -- Professions
@@ -635,5 +635,6 @@ ns.Data = {
     [71309] = { [1] = "b3dd22b26e05", [2] = "6413e9b7ed4a", [3] = "36010caa2e08", [4] = "7ea5022e8624", [5] = "82d846c2608f", [7] = "61f61a7b5378", [8] = "a99bfc665acb", [9] = "f30a52c0a380", [11] = "e39aaa60d383", legacy = "702336267782" },
     [71346] = { [1] = "b3dd22b26e05", [2] = "6413e9b7ed4a", [3] = "36010caa2e08", [4] = "7ea5022e8624", [5] = "82d846c2608f", [7] = "61f61a7b5378", [8] = "a99bfc665acb", [9] = "f30a52c0a380", [11] = "e39aaa60d383", legacy = "702336267782" },
     [71542] = { [1] = "02a51a20e3aa", [2] = "6413e9b7ed4a", [3] = "36010caa2e08", [4] = "7ea5022e8624", [5] = "82d846c2608f", [7] = "61f61a7b5378", [8] = "a99bfc665acb", [9] = "f30a52c0a380", [11] = "e39aaa60d383", legacy = "702336267782" },
+    [71619] = { [1] = "02a51a20e3aa", [2] = "6413e9b7ed4a", [3] = "36010caa2e08", [4] = "7ea5022e8624", [5] = "82d846c2608f", [7] = "61f61a7b5378", [8] = "a99bfc665acb", [9] = "f30a52c0a380", [11] = "e39aaa60d383", legacy = "702336267782" },
   },
 }
